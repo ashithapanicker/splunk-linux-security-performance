@@ -1,0 +1,14 @@
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+credentials/
+secrets/
+
+# Logs and generated local data
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
